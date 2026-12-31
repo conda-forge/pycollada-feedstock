@@ -1,5 +1,5 @@
 {% set name = "pycollada" %}
-{% set version = "0.9.3" %}
+{% set version = "0.10.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/pycollada/pycollada/archive/v{{ version }}.tar.gz
-  sha256: 4cb3a07fc5feaf27b14e276d3b878799ea1377d7a6a49c1e7d78039399e57ecc
+  sha256: 8389ac87a95808edbebb002b65e9c1156ce8a7098f0664f7704118d768b14ed3
 
 build:
-  number: 1
+  number: 0
   script: {{ PYTHON }} -m pip install . -vv
   noarch: python
 
